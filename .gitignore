@@ -1,0 +1,12 @@
+# Generated climate outputs & caches (rebuilt by scripts/07_global_climate_model.py and 08_koppen_and_atlas_climate.py)
+climate/*.npz
+climate/*.tif
+climate/*.gpkg
+qa/*.png
+
+# Python & OS artifacts
+__pycache__/
+*.py[cod]
+*.log
+.DS_Store
+Thumbs.db
